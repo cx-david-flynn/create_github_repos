@@ -1,0 +1,10 @@
+myclinic-web
+myclinic-api-gateway
+myclinic-patient-api
+myclinic-billing-api
+provider-portal-web
+provider-portal-api
+scheduling-svc
+hl7-interface-svc
+claims-batch
+identity-svc
